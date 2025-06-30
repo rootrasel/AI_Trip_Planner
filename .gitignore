@@ -11,4 +11,5 @@ wheels/
 env
 
 # Environment variable files
-.env
+config.bat
+node_modules
